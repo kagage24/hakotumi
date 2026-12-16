@@ -1,0 +1,8 @@
+name = "hako-rank"
+main = "index.js"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hako-rank"
+database_id = "ここにwrangler d1 createで出たIDを貼る"
